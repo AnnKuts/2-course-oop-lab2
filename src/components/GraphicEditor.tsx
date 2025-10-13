@@ -19,7 +19,7 @@ const GraphicEditor: React.FC = () => {
 
   useEffect(() => {
     setCurrentEditor(new PointEditor(shapes));
-    updateTitle('Point');
+    updateTitle('');
   }, [shapes]);
 
   const updateTitle = (shapeName: string) => {
