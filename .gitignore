@@ -7,7 +7,7 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-2-course-oop-lab2/node_modules
+node_moqdules
 dist
 dist-ssr
 *.local

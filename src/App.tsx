@@ -1,5 +1,7 @@
+import GraphicEditor from './components/GraphicEditor';
+
 function App() {
-  return <></>
+  return <GraphicEditor />;
 }
 
-export default App
+export default App;

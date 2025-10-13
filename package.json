@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "2-course-oop-lab2/node_modules/.bin/vite",
-    "build": "2-course-oop-lab2/node_modules/.bin/tsc -b && vite build",
-    "lint": "2-course-oop-lab2/node_modules/.bin/eslint .",
-    "preview": "2-course-oop-lab2/node_modules/.bin/vite preview"
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
   },
   "dependencies": {
     "react": "^19.1.1",
